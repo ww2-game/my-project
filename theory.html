@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <p id="elem1">1</p>
+    <p id="elem2">2</p>
+    <p id="elem3">3</p>
+    <script>
+        let elem1 = document.getElementById("elem1")
+        let elem2 = document.getElementById("elem2")
+        let elem3 = document.getElementById("elem3")
+        console.log(elem1)
+        console.log(elem2)
+        console.log(elem3)
+        elem1.textContent = "chery"
+    </script> -->
+
+
+
+    <!-- <input id="button1" type="submit">
+    <input id="button2" type="submit">
+    <input id="button3" type="submit">
+    <script>
+        let button1 = document.querySelector('#button1')
+        let button2 = document.querySelector('#button2')
+        let button3 = document.querySelector('#button3')
+        button1.addEventListener("click", function(){
+            button1.style.backgroundColor = "red"
+        })
+        button2.addEventListener("click", function(){
+            button2.style.backgroundColor = "purple"
+        })
+        button3.addEventListener("click", function(){
+            button3.style.backgroundColor = "green"
+        })
+    </script> -->
+
+
+
+    <!-- <input id="button1" type="submit" value="button1">
+    <input id="button2" type="submit" value="button2">
+    <script>
+        let button1 = document.querySelector("#button1")
+        let button2 = document.querySelector("#button2")
+        button1.addEventListener("click", func1)
+        button2.addEventListener("click", func2)
+
+
+        function func1() {
+            console.log(1);
+        }
+        function func2() {
+            console.log(2);
+        }
+    </script> -->
+
+
+        <!-- <p id="elem">text</p>
+        <script>
+            let elem = document.querySelector("#elem")
+            elem.addEventListener("click", func1)
+            elem.addEventListener("click", func2)
+            elem.addEventListener("click", func3)
+
+            function func1() {
+                console.log('1');
+            }
+
+            function func2() {
+                console.log('2');
+            }
+
+            function func3() {
+                console.log('3');
+            }
+        </script> -->
+    
+
+
+        <!-- <input type="button" id="click">
+        <script>
+            let click = document.querySelector("#click")
+            click.addEventListener("dblclick", function(){
+                alert("dblclick")
+            })
+            click.addEventListener("mouseover", function(){
+                alert("mouseover")
+            })
+            click.addEventListener("mouseout", function(){
+                alert("mouseout")
+            })
+        </script> -->
+
+        <!-- <input type="button" id="job">
+        <p id="elem">text</p>
+        <script>
+            let elemP = document.querySelector("#elem")
+            let elemInput = document.querySelector("#job")
+            elemInput.addEventListener("click", function(){
+                console.log(elemP.textContent)
+            })
+            elemInput.addEventListener("dblclick", function(){
+                elemP.textContent = "ute papa ute"
+            })
+        </script> -->
+        
+
+
+        <!-- <input type="button" value="press here" id="job">
+        <p id="elem1">56</p>
+        <p id="elem2">65</p>
+        <script>
+            let elem1 = document.querySelector("#elem1")
+            let elem2 = document.querySelector("#elem2")
+            let input = document.querySelector("#job")
+            input.addEventListener("click", function(){
+                alert(+elem1.textContent + +elem2.textContent)
+            })
+        </script> -->
+        
+
+
+        <!-- <input type="button" value="press here" id="job">
+        <p id="elem1">56</p>
+        <p id="elem2">65</p>
+        <script>
+            let elem1 = +document.querySelector("#elem1").textContent
+            let elem2 = +document.querySelector("#elem2").textContent
+            let input = document.querySelector("#job")
+            input.addEventListener("click", function(){
+                alert(elem1 + elem2)
+            })
+        </script> -->
+
+
+
+        <!-- <input type="button" value="press here" id="job">
+        <p id="elem1">56</p>
+        <p id="elem2">65</p>
+        <div id="div"></div>
+        <script>
+            let elem1 = document.querySelector("#elem1")
+            let elem2 = document.querySelector("#elem2")
+            let input = document.querySelector("#job")
+            let div = document.querySelector("#div")
+            input.addEventListener("click", function(){
+                div.textContent = +elem1.textContent + +elem2.textContent
+            })
+        </script> -->
+
+
+
+        <!-- <input type="button" value="press here" id="job">
+        <p id="elem1">56</p>
+        <script>
+            let elem1 = document.querySelector("#elem1")
+            let input = document.querySelector("#job")
+            input.addEventListener("click", function(){
+                elem1.textContent = +elem1.textContent + 1
+            })
+        </script> -->
+
+
+
+        <!-- <input type="button" value="press here" id="job">
+        <p id="elem">ain cvain</p>
+        <script>
+            let elem1 = document.querySelector("#elem")
+            let input = document.querySelector("#job")
+            input.addEventListener("click", function(){
+                elem1.textContent = elem1.textContent + "!"
+            })
+        </script> -->
+
+
+
+        <!-- <input id="elem" type="email">
+        <input type="button" value="press here" id="job">
+        <script>
+            let elem1 = document.querySelector("#elem")
+            let job1 = document.querySelector("#job")
+            job1.addEventListener("click", function(){
+               alert(elem1.type)
+            })
+        </script> -->
+
+
+
+        <!-- <input id="elem" type="email">
+        <input type="button" value="press here" id="button">
+        <script>
+            let elem = document.querySelector("#elem")
+            let button = document.querySelector("#button")
+            button.addEventListener("click", function(){
+               elem.type = 'submit'
+               console.log(elem.type)
+            })
+        </script> -->
+
+
+            <!-- <div id="text">hello</div>
+            <input id="elem1" value="press here" type="button">
+            <input id="elem2" value="okay now here!" type="button">
+            <input id="elem3" value="now the last level" type="button">
+            <script>
+                let elem1 = document.querySelector("#elem1")
+                let elem2 = document.querySelector("#elem2")
+                let elem3 = document.querySelector("#elem3")
+                let text = document.querySelector("#text")
+                elem1.addEventListener("click", function(){
+                    text.style.color = "red"
+                })
+                elem2.addEventListener("click", function(){
+                    text.style.color = "blue"
+                })
+                elem3.addEventListener("click", function(){
+                    text.style.color = "green"
+                })
+            </script> -->
+
+
+
+        <!-- <input id="myUser" placeholder="your password" type="password">
+        <input id="start" value="show" type="button">
+        <div id="text"></div>
+        <script>
+            let myUser = document.querySelector("#myUser")
+            let start = document.querySelector("#start")
+            let text = document.querySelector("#text")
+            start.addEventListener("click", function(){
+                text.textContent = myUser.value
+            })
+        </script> -->
+
+
+
+
+        <!-- <input id="button" value="press here" type="button">
+        <a id="href" href="https://youtube.com/">here!!!!</a>
+        <p id="p"></p>
+        <script>
+            let button = document.querySelector("#button")
+            let href = document.querySelector("#href")
+            let p = document.querySelector("#p")
+            button.addEventListener("click", function(){
+                p.textContent = href.href
+            })
+        </script> -->
+
+
+
+        <!-- <input id="button" value="press here" type="button">
+        <a id="href" href="https://youtube.com/">here!!!!</a>
+        <script>
+            let button = document.querySelector("#button")
+            let href = document.querySelector("#href")
+            button.addEventListener("click", function(){
+                href.textContent = href.textContent + "(" +  href.href + ")"
+            })
+        </script> -->
+
+
+
+        <!-- <input type="button" value="press here" id="button">
+        <img id="img" src="https://avatarko.ru/img/kartinka/1/multfilm_pingviny.jpg" alt="">
+        <script>
+            let button = document.querySelector("#button")
+            let img = document.querySelector("#img")
+            button.addEventListener("click", function(){
+                img.width = 300
+            })
+        </script> -->
+
+
+        <!-- <input type="button" value="press here" id="button">
+        <img id="img" src="https://avatarko.ru/img/kartinka/1/multfilm_pingviny.jpg" alt="" width="1px">
+        <script>
+            let button = document.querySelector("#button")
+            let img = document.querySelector("#img")
+            button.addEventListener("click", function(){
+                img.width = img.width * 2 
+            })
+        </script> -->
+
+
+
+        <!-- <input type="button" value="press here" id="button">
+        <input type="button" value="press here" id="button2">
+        <img id="img" src="https://avatarko.ru/img/kartinka/1/multfilm_pingviny.jpg" alt="">
+        <script>
+            let button = document.querySelector("#button")
+            let button2 = document.querySelector("#button2")
+            let img = document.querySelector("#img")
+            button.addEventListener("click", function(){
+                img.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU5N080RosQZW5QcjonyFpNVlP2DZAKXKKnQ&s"
+            })
+            button2.addEventListener("click", function(){
+                img.src = "https://avatarko.ru/img/kartinka/1/multfilm_pingviny.jpg"
+            })
+        </script> -->
+
+
+        <!-- <input type="text" value="1" id="text">
+        <input type="text" value="2" id="text2">
+        <input type="button" value="press here" id="button">
+        <script>
+            let text = document.querySelector("#text")
+            let text2 = document.querySelector("#text2")
+            let button = document.querySelector("#button")
+            let value = text.value
+            let value2 = text2.value
+            button.addEventListener("click", function(){
+                text.value = value2
+                text2.value = value
+            })
+        </script> -->
+
+
+
+        <!-- <input type="text" id="text">
+        <input type="text" id="text2">
+        <input type="button" value="press here" id="button">
+        <script>
+            let text = document.querySelector("#text")
+            let text2 = document.querySelector("#text2")
+            let button = document.querySelector("#button")
+            button.addEventListener("click", function(){
+                text2.value = text.value * text.value
+            })
+        </script> -->
+
+
+
+        <!-- <input type="text" id="input">
+        <script>
+            let input = document.querySelector("#input")
+            input.addEventListener("focus", function(){
+                input.value = 1
+            })
+             input.addEventListener("blur", function(){
+                input.value = 2
+            })
+        </script> -->
+
+
+
+        <!-- <input type="text" value="hello" id="input">
+        <script>
+            let input = document.querySelector("#input")
+            input.addEventListener("focus", function(){
+                input.value = ""
+            })
+             input.addEventListener("blur", function(){
+                input.value = "hello"
+            })
+        </script> -->
+
+        
+
+        <!-- <input type="button" value="press here" id="button">
+        <div id="elem" class="aaa bbb ccc"></div>
+        <script>
+            let button = document.querySelector("#button")
+            let elem = document.querySelector("#elem")
+            button.addEventListener("click", function(){
+                console.log(elem.className)
+                console.log(typeof(elem.className))
+                let arr = elem.className.split(" ")
+                console.log(arr)
+            })
+        </script> -->
+
+
+
+        <!-- <img id="image" src="avatar.png">
+        <script>
+            console.log(document.querySelector('#image').src)
+        </script>     -->
+
+
+        <!-- <input type="button" value="press here" id="button">
+        <script>
+            document.querySelector("#button").value = "click here please"
+            document.querySelector("#button").type = "text"
+            document.querySelector("#button").style.color = "cyan"
+        </script> -->
+
+
+
+        <!-- <input type="button" value="press here" id="button">
+        <script>
+            let button = document.querySelector("#button")
+            button.value = "click here please"
+            button.type = "text"
+            button.style.color = "cyan"
+        </script> -->
+
+
+
+        <!-- <div id="a">1</div>  
+        <div id="b">2</div>  
+        <div id="c">3</div>  
+        <script>  
+            let elem1 = document.querySelector('#a');  
+            let elem2 = document.querySelector('#b');  
+            let elem3 = document.querySelector('#c');  
+            function func1() {  
+                elem1.textContent = 'hello';  
+            }  
+            function func2() {  
+                elem2.textContent = 'hello';  
+            }  
+            function func3() {  
+                elem3.textContent = 'hello';  
+            }  
+            func1();  
+            func2();  
+            func3();  
+        </script> -->
+
+
+
+        <div id="a">1</div>  
+        <div id="b">2</div>  
+        <div id="c">3</div>  
+        <script>  
+            let elem1 = document.querySelector('#a');  
+            let elem2 = document.querySelector('#b');  
+            let elem3 = document.querySelector('#c');  
+            function func() {  
+                this.textContent = 'hello';  
+            }  
+            func.call(elem1);  
+            func.call(elem2);  
+            func.call(elem3);  
+        </script> 
+</body>
+</html>
